@@ -1,0 +1,4282 @@
+{
+  "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3",
+  "selected_models": {
+    "unified_core_l2_k7": {
+      "metadata": {
+        "artifact_name": "unified_core_l2_k7",
+        "experiment_name": "C2_unified_core_l2_genre",
+        "role": "Primary Unified Model",
+        "scope": "unified",
+        "k": 7,
+        "n_samples": 8790,
+        "n_features": 58,
+        "feature_names": [
+          "is_tv_or_movie_binary",
+          "genre_Action & Adventure",
+          "genre_Anime Features",
+          "genre_Anime Series",
+          "genre_British TV Shows",
+          "genre_Children & Family Movies",
+          "genre_Classic & Cult TV",
+          "genre_Classic Movies",
+          "genre_Comedies",
+          "genre_Crime TV Shows",
+          "genre_Cult Movies",
+          "genre_Documentaries",
+          "genre_Docuseries",
+          "genre_Dramas",
+          "genre_Faith & Spirituality",
+          "genre_Horror Movies",
+          "genre_Independent Movies",
+          "genre_International Movies",
+          "genre_International TV Shows",
+          "genre_Kids' TV",
+          "genre_Korean TV Shows",
+          "genre_LGBTQ Movies",
+          "genre_Movies",
+          "genre_Music & Musicals",
+          "genre_Reality TV",
+          "genre_Romantic Movies",
+          "genre_Romantic TV Shows",
+          "genre_Sci-Fi & Fantasy",
+          "genre_Science & Nature TV",
+          "genre_Spanish-Language TV Shows",
+          "genre_Sports Movies",
+          "genre_Stand-Up Comedy",
+          "genre_Stand-Up Comedy & Talk Shows",
+          "genre_TV Action & Adventure",
+          "genre_TV Comedies",
+          "genre_TV Dramas",
+          "genre_TV Horror",
+          "genre_TV Mysteries",
+          "genre_TV Sci-Fi & Fantasy",
+          "genre_TV Shows",
+          "genre_TV Thrillers",
+          "genre_Teen TV Shows",
+          "genre_Thrillers",
+          "rating_G",
+          "rating_NR",
+          "rating_Other",
+          "rating_PG",
+          "rating_PG-13",
+          "rating_R",
+          "rating_TV-14",
+          "rating_TV-G",
+          "rating_TV-MA",
+          "rating_TV-PG",
+          "rating_TV-Y",
+          "rating_TV-Y7",
+          "release_year_log_age",
+          "movie_duration_min_z",
+          "tv_seasons_z"
+        ],
+        "block_slices": {
+          "type": [
+            0,
+            1
+          ],
+          "genres": [
+            1,
+            43
+          ],
+          "rating": [
+            43,
+            55
+          ],
+          "release_year": [
+            55,
+            56
+          ],
+          "duration": [
+            56,
+            58
+          ]
+        },
+        "inertia": 18999.77,
+        "full_dataset_silhouette": 0.1464,
+        "davies_bouldin": 1.7513,
+        "calinski_harabasz": 1152.61,
+        "seed_ari_42_vs_123": 0.9959,
+        "seed_ari_42_vs_2026": 0.9959,
+        "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3"
+      },
+      "model_path": "models/unified_core_l2_k7.joblib",
+      "assignments_path": "outputs/cluster_assignments_unified_core_l2_k7.csv",
+      "profiles": [
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 0,
+          "size": 1639,
+          "pct_of_scope": 18.65,
+          "type_composition": {
+            "TV Show": {
+              "count": 1639,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International TV Shows",
+              "count": 927,
+              "pct_of_cluster": 56.56
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 473,
+              "pct_of_cluster": 28.86
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 313,
+              "pct_of_cluster": 19.1
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 299,
+              "pct_of_cluster": 18.24
+            },
+            {
+              "genre": "Kids' TV",
+              "count": 270,
+              "pct_of_cluster": 16.47
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 661,
+              "pct": 40.33
+            },
+            {
+              "name": "TV-14",
+              "count": 473,
+              "pct": 28.86
+            },
+            {
+              "name": "TV-PG",
+              "count": 231,
+              "pct": 14.09
+            },
+            {
+              "name": "TV-Y",
+              "count": 116,
+              "pct": 7.08
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 416,
+              "pct": 25.38
+            },
+            {
+              "name": "Pakistan",
+              "count": 222,
+              "pct": 13.54
+            },
+            {
+              "name": "United Kingdom",
+              "count": 170,
+              "pct": 10.37
+            },
+            {
+              "name": "Japan",
+              "count": 129,
+              "pct": 7.87
+            },
+            {
+              "name": "South Korea",
+              "count": 126,
+              "pct": 7.69
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.3,
+            "median": 2017,
+            "min": 2005,
+            "max": 2019,
+            "q25": 2015,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 1639,
+            "mean": 1.33,
+            "median": 1.0,
+            "max": 3,
+            "one_season_pct": 75.2
+          },
+          "representative_titles": [
+            {
+              "show_id": "s5289",
+              "title": "A Boy Name Flora A",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "Taiwan"
+            },
+            {
+              "show_id": "s8430",
+              "title": "The Most Beautiful Hands of Delhi",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "Sweden"
+            },
+            {
+              "show_id": "s5678",
+              "title": "Tokyo Trial",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Dramas",
+              "country": "Canada"
+            },
+            {
+              "show_id": "s4934",
+              "title": "AMO",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Dramas",
+              "country": "Philippines"
+            },
+            {
+              "show_id": "s2907",
+              "title": "On the Real",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Dramas",
+              "country": "Nigeria"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 1,
+          "size": 233,
+          "pct_of_scope": 2.65,
+          "type_composition": {
+            "TV Show": {
+              "count": 233,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "TV Dramas",
+              "count": 87,
+              "pct_of_cluster": 37.34
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 85,
+              "pct_of_cluster": 36.48
+            },
+            {
+              "genre": "International TV Shows",
+              "count": 51,
+              "pct_of_cluster": 21.89
+            },
+            {
+              "genre": "Kids' TV",
+              "count": 49,
+              "pct_of_cluster": 21.03
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 37,
+              "pct_of_cluster": 15.88
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 82,
+              "pct": 35.19
+            },
+            {
+              "name": "TV-MA",
+              "count": 80,
+              "pct": 34.33
+            },
+            {
+              "name": "TV-PG",
+              "count": 24,
+              "pct": 10.3
+            },
+            {
+              "name": "TV-Y7",
+              "count": 22,
+              "pct": 9.44
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 147,
+              "pct": 63.09
+            },
+            {
+              "name": "United Kingdom",
+              "count": 27,
+              "pct": 11.59
+            },
+            {
+              "name": "Canada",
+              "count": 17,
+              "pct": 7.3
+            },
+            {
+              "name": "Japan",
+              "count": 7,
+              "pct": 3.0
+            },
+            {
+              "name": "Australia",
+              "count": 6,
+              "pct": 2.58
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2015.2,
+            "median": 2018,
+            "min": 1967,
+            "max": 2021,
+            "q25": 2015,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 233,
+            "mean": 5.82,
+            "median": 5.0,
+            "max": 17,
+            "one_season_pct": 0.0
+          },
+          "representative_titles": [
+            {
+              "show_id": "s6743",
+              "title": "Father Brown",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "British TV Shows, Crime TV Shows, TV Dramas",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s5166",
+              "title": "Longmire",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "6 Seasons",
+              "listed_in": "Crime TV Shows, TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s668",
+              "title": "Glee",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "TV Comedies, TV Dramas, Teen TV Shows",
+              "country": "United States"
+            },
+            {
+              "show_id": "s1060",
+              "title": "House of Cards",
+              "type": "TV Show",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "6 Seasons",
+              "listed_in": "TV Dramas, TV Thrillers",
+              "country": "United States"
+            },
+            {
+              "show_id": "s2719",
+              "title": "Community",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "TV Comedies",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 2,
+          "size": 892,
+          "pct_of_scope": 10.15,
+          "type_composition": {
+            "Movie": {
+              "count": 892,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 713,
+              "pct_of_cluster": 79.93
+            },
+            {
+              "genre": "Dramas",
+              "count": 630,
+              "pct_of_cluster": 70.63
+            },
+            {
+              "genre": "Comedies",
+              "count": 280,
+              "pct_of_cluster": 31.39
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 199,
+              "pct_of_cluster": 22.31
+            },
+            {
+              "genre": "Romantic Movies",
+              "count": 139,
+              "pct_of_cluster": 15.58
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 496,
+              "pct": 55.61
+            },
+            {
+              "name": "TV-MA",
+              "count": 129,
+              "pct": 14.46
+            },
+            {
+              "name": "TV-PG",
+              "count": 91,
+              "pct": 10.2
+            },
+            {
+              "name": "R",
+              "count": 82,
+              "pct": 9.19
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "India",
+              "count": 535,
+              "pct": 59.98
+            },
+            {
+              "name": "United States",
+              "count": 115,
+              "pct": 12.89
+            },
+            {
+              "name": "United Kingdom",
+              "count": 32,
+              "pct": 3.59
+            },
+            {
+              "name": "Not Given",
+              "count": 23,
+              "pct": 2.58
+            },
+            {
+              "name": "Philippines",
+              "count": 21,
+              "pct": 2.35
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2009.3,
+            "median": 2013,
+            "min": 1959,
+            "max": 2021,
+            "q25": 2006,
+            "q75": 2016
+          },
+          "movie_duration_min_stats": {
+            "count": 892,
+            "mean": 142.6,
+            "median": 137.0,
+            "q25": 128.0,
+            "q75": 153.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s4427",
+              "title": "Barfi!",
+              "type": "Movie",
+              "release_year": 2012,
+              "rating": "TV-14",
+              "duration": "144 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s2725",
+              "title": "Gori Tere Pyaar Mein",
+              "type": "Movie",
+              "release_year": 2013,
+              "rating": "TV-14",
+              "duration": "144 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s218",
+              "title": "The Dirty Picture",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "145 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s4424",
+              "title": "ABCD: Any Body Can Dance",
+              "type": "Movie",
+              "release_year": 2013,
+              "rating": "TV-14",
+              "duration": "136 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s4573",
+              "title": "Jatt James Bond",
+              "type": "Movie",
+              "release_year": 2014,
+              "rating": "TV-14",
+              "duration": "142 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 3,
+          "size": 876,
+          "pct_of_scope": 9.97,
+          "type_composition": {
+            "Movie": {
+              "count": 876,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Stand-Up Comedy",
+              "count": 282,
+              "pct_of_cluster": 32.19
+            },
+            {
+              "genre": "Documentaries",
+              "count": 263,
+              "pct_of_cluster": 30.02
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 225,
+              "pct_of_cluster": 25.68
+            },
+            {
+              "genre": "International Movies",
+              "count": 128,
+              "pct_of_cluster": 14.61
+            },
+            {
+              "genre": "Comedies",
+              "count": 83,
+              "pct_of_cluster": 9.47
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 343,
+              "pct": 39.16
+            },
+            {
+              "name": "TV-PG",
+              "count": 126,
+              "pct": 14.38
+            },
+            {
+              "name": "TV-14",
+              "count": 116,
+              "pct": 13.24
+            },
+            {
+              "name": "TV-Y",
+              "count": 115,
+              "pct": 13.13
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 459,
+              "pct": 52.4
+            },
+            {
+              "name": "Not Given",
+              "count": 82,
+              "pct": 9.36
+            },
+            {
+              "name": "United Kingdom",
+              "count": 66,
+              "pct": 7.53
+            },
+            {
+              "name": "India",
+              "count": 46,
+              "pct": 5.25
+            },
+            {
+              "name": "Pakistan",
+              "count": 44,
+              "pct": 5.02
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.8,
+            "median": 2017,
+            "min": 1990,
+            "max": 2021,
+            "q25": 2016,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": {
+            "count": 876,
+            "mean": 55.0,
+            "median": 59.0,
+            "q25": 46.0,
+            "q75": 68.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s4700",
+              "title": "Yoo Byung Jae: Discomfort Zone",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "54 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "South Korea"
+            },
+            {
+              "show_id": "s3647",
+              "title": "Demetri Martin: The Overthinker",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "56 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5050",
+              "title": "Kavin Jay: Everybody Calm Down!",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "53 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "United States"
+            },
+            {
+              "show_id": "s4526",
+              "title": "Mo Amer: The Vagabond",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "57 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "United States"
+            },
+            {
+              "show_id": "s4685",
+              "title": "Bert Kreischer: Secret Time",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "57 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "Not Given"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 4,
+          "size": 2643,
+          "pct_of_scope": 30.07,
+          "type_composition": {
+            "Movie": {
+              "count": 2643,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 1287,
+              "pct_of_cluster": 48.69
+            },
+            {
+              "genre": "Dramas",
+              "count": 1159,
+              "pct_of_cluster": 43.85
+            },
+            {
+              "genre": "Comedies",
+              "count": 706,
+              "pct_of_cluster": 26.71
+            },
+            {
+              "genre": "Independent Movies",
+              "count": 520,
+              "pct_of_cluster": 19.67
+            },
+            {
+              "genre": "Documentaries",
+              "count": 439,
+              "pct_of_cluster": 16.61
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 1202,
+              "pct": 45.48
+            },
+            {
+              "name": "TV-14",
+              "count": 541,
+              "pct": 20.47
+            },
+            {
+              "name": "R",
+              "count": 350,
+              "pct": 13.24
+            },
+            {
+              "name": "TV-PG",
+              "count": 204,
+              "pct": 7.72
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 969,
+              "pct": 36.66
+            },
+            {
+              "name": "India",
+              "count": 260,
+              "pct": 9.84
+            },
+            {
+              "name": "United Kingdom",
+              "count": 199,
+              "pct": 7.53
+            },
+            {
+              "name": "Canada",
+              "count": 130,
+              "pct": 4.92
+            },
+            {
+              "name": "Spain",
+              "count": 100,
+              "pct": 3.78
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.7,
+            "median": 2017,
+            "min": 2010,
+            "max": 2019,
+            "q25": 2016,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": {
+            "count": 2643,
+            "mean": 98.7,
+            "median": 97.0,
+            "q25": 90.0,
+            "q75": 107.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s5530",
+              "title": "Slam",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "99 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Italy"
+            },
+            {
+              "show_id": "s4883",
+              "title": "Thi Mai",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "99 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Spain"
+            },
+            {
+              "show_id": "s3145",
+              "title": "Potato Potahto",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "104 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Ghana"
+            },
+            {
+              "show_id": "s4199",
+              "title": "All of You",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "104 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Philippines"
+            },
+            {
+              "show_id": "s5352",
+              "title": "Handsome Devil",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "TV-MA",
+              "duration": "95 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Ireland"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 5,
+          "size": 1176,
+          "pct_of_scope": 13.38,
+          "type_composition": {
+            "Movie": {
+              "count": 1086,
+              "pct": 92.35
+            },
+            "TV Show": {
+              "count": 90,
+              "pct": 7.65
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Comedies",
+              "count": 431,
+              "pct_of_cluster": 36.65
+            },
+            {
+              "genre": "Dramas",
+              "count": 338,
+              "pct_of_cluster": 28.74
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 278,
+              "pct_of_cluster": 23.64
+            },
+            {
+              "genre": "International Movies",
+              "count": 274,
+              "pct_of_cluster": 23.3
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 160,
+              "pct_of_cluster": 13.61
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "R",
+              "count": 295,
+              "pct": 25.09
+            },
+            {
+              "name": "PG-13",
+              "count": 247,
+              "pct": 21.0
+            },
+            {
+              "name": "TV-14",
+              "count": 166,
+              "pct": 14.12
+            },
+            {
+              "name": "PG",
+              "count": 152,
+              "pct": 12.93
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 712,
+              "pct": 60.54
+            },
+            {
+              "name": "United Kingdom",
+              "count": 74,
+              "pct": 6.29
+            },
+            {
+              "name": "India",
+              "count": 61,
+              "pct": 5.19
+            },
+            {
+              "name": "Hong Kong",
+              "count": 51,
+              "pct": 4.34
+            },
+            {
+              "name": "Egypt",
+              "count": 37,
+              "pct": 3.15
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2000.1,
+            "median": 2005,
+            "min": 1925,
+            "max": 2014,
+            "q25": 1996,
+            "q75": 2009
+          },
+          "movie_duration_min_stats": {
+            "count": 1086,
+            "mean": 100.1,
+            "median": 100.0,
+            "q25": 91.0,
+            "q75": 110.0
+          },
+          "tv_seasons_stats": {
+            "count": 90,
+            "mean": 1.46,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 72.2
+          },
+          "representative_titles": [
+            {
+              "show_id": "s6082",
+              "title": "About a Boy",
+              "type": "Movie",
+              "release_year": 2002,
+              "rating": "PG-13",
+              "duration": "101 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s953",
+              "title": "The Whole Nine Yards",
+              "type": "Movie",
+              "release_year": 2000,
+              "rating": "R",
+              "duration": "99 min",
+              "listed_in": "Action & Adventure, Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s8447",
+              "title": "The Parole Officer",
+              "type": "Movie",
+              "release_year": 2001,
+              "rating": "R",
+              "duration": "94 min",
+              "listed_in": "Action & Adventure, Comedies",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s6148",
+              "title": "American Psycho",
+              "type": "Movie",
+              "release_year": 2000,
+              "rating": "R",
+              "duration": "102 min",
+              "listed_in": "Comedies, Cult Movies, Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s7240",
+              "title": "Kung Fu Hustle",
+              "type": "Movie",
+              "release_year": 2004,
+              "rating": "R",
+              "duration": "99 min",
+              "listed_in": "Action & Adventure, Comedies, Cult Movies",
+              "country": "Hong Kong"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_l2_k7",
+          "cluster_id": 6,
+          "size": 1331,
+          "pct_of_scope": 15.14,
+          "type_composition": {
+            "TV Show": {
+              "count": 702,
+              "pct": 52.74
+            },
+            "Movie": {
+              "count": 629,
+              "pct": 47.26
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 350,
+              "pct_of_cluster": 26.3
+            },
+            {
+              "genre": "International TV Shows",
+              "count": 349,
+              "pct_of_cluster": 26.22
+            },
+            {
+              "genre": "Dramas",
+              "count": 268,
+              "pct_of_cluster": 20.14
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 193,
+              "pct_of_cluster": 14.5
+            },
+            {
+              "genre": "Comedies",
+              "count": 174,
+              "pct_of_cluster": 13.07
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 663,
+              "pct": 49.81
+            },
+            {
+              "name": "TV-14",
+              "count": 283,
+              "pct": 21.26
+            },
+            {
+              "name": "TV-PG",
+              "count": 102,
+              "pct": 7.66
+            },
+            {
+              "name": "R",
+              "count": 68,
+              "pct": 5.11
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 422,
+              "pct": 31.71
+            },
+            {
+              "name": "Pakistan",
+              "count": 121,
+              "pct": 9.09
+            },
+            {
+              "name": "Not Given",
+              "count": 110,
+              "pct": 8.26
+            },
+            {
+              "name": "India",
+              "count": 99,
+              "pct": 7.44
+            },
+            {
+              "name": "United Kingdom",
+              "count": 70,
+              "pct": 5.26
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2020.4,
+            "median": 2020,
+            "min": 2019,
+            "max": 2021,
+            "q25": 2020,
+            "q75": 2021
+          },
+          "movie_duration_min_stats": {
+            "count": 629,
+            "mean": 103.7,
+            "median": 101.0,
+            "q25": 92.0,
+            "q75": 114.0
+          },
+          "tv_seasons_stats": {
+            "count": 702,
+            "mean": 1.43,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 70.4
+          },
+          "representative_titles": [
+            {
+              "show_id": "s3045",
+              "title": "Live Twice, Love Once",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "102 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Spain"
+            },
+            {
+              "show_id": "s1347",
+              "title": "All My Friends Are Dead",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "97 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Poland"
+            },
+            {
+              "show_id": "s502",
+              "title": "Mama Drama",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "105 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Nigeria"
+            },
+            {
+              "show_id": "s269",
+              "title": "Unroyal",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "97 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Nigeria"
+            },
+            {
+              "show_id": "s1647",
+              "title": "Mosul",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "103 min",
+              "listed_in": "Action & Adventure, Dramas, International Movies",
+              "country": "United States"
+            }
+          ]
+        }
+      ]
+    },
+    "movie_stratified_k7": {
+      "metadata": {
+        "artifact_name": "movie_stratified_k7",
+        "experiment_name": "B1_movie_stratified_core",
+        "role": "Primary Movie-Stratified Model",
+        "scope": "movie",
+        "k": 7,
+        "n_samples": 6126,
+        "n_features": 34,
+        "feature_names": [
+          "genre_Action & Adventure",
+          "genre_Anime Features",
+          "genre_Children & Family Movies",
+          "genre_Classic Movies",
+          "genre_Comedies",
+          "genre_Cult Movies",
+          "genre_Documentaries",
+          "genre_Dramas",
+          "genre_Faith & Spirituality",
+          "genre_Horror Movies",
+          "genre_Independent Movies",
+          "genre_International Movies",
+          "genre_LGBTQ Movies",
+          "genre_Movies",
+          "genre_Music & Musicals",
+          "genre_Romantic Movies",
+          "genre_Sci-Fi & Fantasy",
+          "genre_Sports Movies",
+          "genre_Stand-Up Comedy",
+          "genre_Thrillers",
+          "rating_G",
+          "rating_NR",
+          "rating_Other",
+          "rating_PG",
+          "rating_PG-13",
+          "rating_R",
+          "rating_TV-14",
+          "rating_TV-G",
+          "rating_TV-MA",
+          "rating_TV-PG",
+          "rating_TV-Y",
+          "rating_TV-Y7",
+          "release_year_log_age",
+          "movie_duration_min_z"
+        ],
+        "block_slices": {
+          "genres": [
+            0,
+            20
+          ],
+          "rating": [
+            20,
+            32
+          ],
+          "release_year": [
+            32,
+            33
+          ],
+          "duration": [
+            33,
+            34
+          ]
+        },
+        "inertia": 11248.64,
+        "full_dataset_silhouette": 0.1632,
+        "davies_bouldin": 1.8219,
+        "calinski_harabasz": 964.2,
+        "seed_ari_42_vs_123": 0.992,
+        "seed_ari_42_vs_2026": 0.9996,
+        "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3"
+      },
+      "model_path": "models/movie_stratified_k7.joblib",
+      "assignments_path": "outputs/cluster_assignments_movie_stratified_k7.csv",
+      "profiles": [
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 0,
+          "size": 884,
+          "pct_of_scope": 14.43,
+          "type_composition": {
+            "Movie": {
+              "count": 884,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Comedies",
+              "count": 352,
+              "pct_of_cluster": 39.82
+            },
+            {
+              "genre": "Dramas",
+              "count": 270,
+              "pct_of_cluster": 30.54
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 238,
+              "pct_of_cluster": 26.92
+            },
+            {
+              "genre": "International Movies",
+              "count": 199,
+              "pct_of_cluster": 22.51
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 136,
+              "pct_of_cluster": 15.38
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "PG-13",
+              "count": 226,
+              "pct": 25.57
+            },
+            {
+              "name": "R",
+              "count": 226,
+              "pct": 25.57
+            },
+            {
+              "name": "PG",
+              "count": 135,
+              "pct": 15.27
+            },
+            {
+              "name": "TV-MA",
+              "count": 95,
+              "pct": 10.75
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 577,
+              "pct": 65.27
+            },
+            {
+              "name": "United Kingdom",
+              "count": 51,
+              "pct": 5.77
+            },
+            {
+              "name": "Hong Kong",
+              "count": 43,
+              "pct": 4.86
+            },
+            {
+              "name": "India",
+              "count": 36,
+              "pct": 4.07
+            },
+            {
+              "name": "Egypt",
+              "count": 21,
+              "pct": 2.38
+            }
+          ],
+          "release_year_stats": {
+            "mean": 1998.3,
+            "median": 2003,
+            "min": 1942,
+            "max": 2012,
+            "q25": 1993,
+            "q75": 2008
+          },
+          "movie_duration_min_stats": {
+            "count": 884,
+            "mean": 100.1,
+            "median": 100.0,
+            "q25": 91.0,
+            "q75": 111.2
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s6082",
+              "title": "About a Boy",
+              "type": "Movie",
+              "release_year": 2002,
+              "rating": "PG-13",
+              "duration": "101 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s6007",
+              "title": "28 Days",
+              "type": "Movie",
+              "release_year": 2000,
+              "rating": "PG-13",
+              "duration": "104 min",
+              "listed_in": "Comedies, Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s953",
+              "title": "The Whole Nine Yards",
+              "type": "Movie",
+              "release_year": 2000,
+              "rating": "R",
+              "duration": "99 min",
+              "listed_in": "Action & Adventure, Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s8541",
+              "title": "The Tuxedo",
+              "type": "Movie",
+              "release_year": 2002,
+              "rating": "PG-13",
+              "duration": "99 min",
+              "listed_in": "Action & Adventure, Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s567",
+              "title": "Charlie's Angels",
+              "type": "Movie",
+              "release_year": 2000,
+              "rating": "PG-13",
+              "duration": "98 min",
+              "listed_in": "Action & Adventure, Comedies",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 1,
+          "size": 831,
+          "pct_of_scope": 13.57,
+          "type_composition": {
+            "Movie": {
+              "count": 831,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Stand-Up Comedy",
+              "count": 273,
+              "pct_of_cluster": 32.85
+            },
+            {
+              "genre": "Documentaries",
+              "count": 233,
+              "pct_of_cluster": 28.04
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 223,
+              "pct_of_cluster": 26.84
+            },
+            {
+              "genre": "International Movies",
+              "count": 112,
+              "pct_of_cluster": 13.48
+            },
+            {
+              "genre": "Comedies",
+              "count": 81,
+              "pct_of_cluster": 9.75
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 320,
+              "pct": 38.51
+            },
+            {
+              "name": "TV-PG",
+              "count": 125,
+              "pct": 15.04
+            },
+            {
+              "name": "TV-Y",
+              "count": 114,
+              "pct": 13.72
+            },
+            {
+              "name": "TV-14",
+              "count": 100,
+              "pct": 12.03
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 434,
+              "pct": 52.23
+            },
+            {
+              "name": "Not Given",
+              "count": 79,
+              "pct": 9.51
+            },
+            {
+              "name": "United Kingdom",
+              "count": 65,
+              "pct": 7.82
+            },
+            {
+              "name": "India",
+              "count": 46,
+              "pct": 5.54
+            },
+            {
+              "name": "Pakistan",
+              "count": 43,
+              "pct": 5.17
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.8,
+            "median": 2018,
+            "min": 1990,
+            "max": 2021,
+            "q25": 2016,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": {
+            "count": 831,
+            "mean": 53.8,
+            "median": 59.0,
+            "q25": 44.5,
+            "q75": 67.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s4700",
+              "title": "Yoo Byung Jae: Discomfort Zone",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "54 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "South Korea"
+            },
+            {
+              "show_id": "s5050",
+              "title": "Kavin Jay: Everybody Calm Down!",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "53 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "United States"
+            },
+            {
+              "show_id": "s3647",
+              "title": "Demetri Martin: The Overthinker",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "56 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5002",
+              "title": "Malena Pichot: Estupidez compleja",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "51 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "Argentina"
+            },
+            {
+              "show_id": "s4750",
+              "title": "Coco y Raulito: Carrusel de ternura",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "57 min",
+              "listed_in": "Stand-Up Comedy",
+              "country": "Mexico"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 2,
+          "size": 798,
+          "pct_of_scope": 13.03,
+          "type_composition": {
+            "Movie": {
+              "count": 798,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 595,
+              "pct_of_cluster": 74.56
+            },
+            {
+              "genre": "Dramas",
+              "count": 383,
+              "pct_of_cluster": 47.99
+            },
+            {
+              "genre": "Comedies",
+              "count": 261,
+              "pct_of_cluster": 32.71
+            },
+            {
+              "genre": "Documentaries",
+              "count": 133,
+              "pct_of_cluster": 16.67
+            },
+            {
+              "genre": "Romantic Movies",
+              "count": 131,
+              "pct_of_cluster": 16.42
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 798,
+              "pct": 100.0
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "India",
+              "count": 251,
+              "pct": 31.45
+            },
+            {
+              "name": "United States",
+              "count": 147,
+              "pct": 18.42
+            },
+            {
+              "name": "Egypt",
+              "count": 53,
+              "pct": 6.64
+            },
+            {
+              "name": "Nigeria",
+              "count": 37,
+              "pct": 4.64
+            },
+            {
+              "name": "Philippines",
+              "count": 35,
+              "pct": 4.39
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.1,
+            "median": 2017,
+            "min": 2007,
+            "max": 2019,
+            "q25": 2015,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": {
+            "count": 798,
+            "mean": 104.4,
+            "median": 103.0,
+            "q25": 92.0,
+            "q75": 117.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s5052",
+              "title": "The Bros",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "102 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "South Korea"
+            },
+            {
+              "show_id": "s8720",
+              "title": "What a Wonderful Family!",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "102 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "China"
+            },
+            {
+              "show_id": "s5531",
+              "title": "The Wedding Party",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "101 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Nigeria"
+            },
+            {
+              "show_id": "s4691",
+              "title": "Bareilly Ki Barfi",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "110 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s7718",
+              "title": "Paulettante Veedu",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "104 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 3,
+          "size": 648,
+          "pct_of_scope": 10.58,
+          "type_composition": {
+            "Movie": {
+              "count": 648,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 366,
+              "pct_of_cluster": 56.48
+            },
+            {
+              "genre": "Dramas",
+              "count": 279,
+              "pct_of_cluster": 43.06
+            },
+            {
+              "genre": "Comedies",
+              "count": 184,
+              "pct_of_cluster": 28.4
+            },
+            {
+              "genre": "Documentaries",
+              "count": 95,
+              "pct_of_cluster": 14.66
+            },
+            {
+              "genre": "Romantic Movies",
+              "count": 89,
+              "pct_of_cluster": 13.73
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 274,
+              "pct": 42.28
+            },
+            {
+              "name": "TV-14",
+              "count": 142,
+              "pct": 21.91
+            },
+            {
+              "name": "R",
+              "count": 69,
+              "pct": 10.65
+            },
+            {
+              "name": "TV-PG",
+              "count": 54,
+              "pct": 8.33
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 183,
+              "pct": 28.24
+            },
+            {
+              "name": "Not Given",
+              "count": 91,
+              "pct": 14.04
+            },
+            {
+              "name": "India",
+              "count": 84,
+              "pct": 12.96
+            },
+            {
+              "name": "United Kingdom",
+              "count": 26,
+              "pct": 4.01
+            },
+            {
+              "name": "Indonesia",
+              "count": 21,
+              "pct": 3.24
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2020.4,
+            "median": 2020,
+            "min": 2019,
+            "max": 2021,
+            "q25": 2020,
+            "q75": 2021
+          },
+          "movie_duration_min_stats": {
+            "count": 648,
+            "mean": 104.4,
+            "median": 102.0,
+            "q25": 92.0,
+            "q75": 115.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s3045",
+              "title": "Live Twice, Love Once",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "102 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Spain"
+            },
+            {
+              "show_id": "s1492",
+              "title": "AK vs AK",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "109 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s502",
+              "title": "Mama Drama",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "105 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Nigeria"
+            },
+            {
+              "show_id": "s1897",
+              "title": "\u00d2l\u00f2t\u016br\u00e9",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "107 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Nigeria"
+            },
+            {
+              "show_id": "s857",
+              "title": "Strain",
+              "type": "Movie",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "107 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Not Given"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 4,
+          "size": 1296,
+          "pct_of_scope": 21.16,
+          "type_composition": {
+            "Movie": {
+              "count": 1296,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 773,
+              "pct_of_cluster": 59.65
+            },
+            {
+              "genre": "Dramas",
+              "count": 585,
+              "pct_of_cluster": 45.14
+            },
+            {
+              "genre": "Comedies",
+              "count": 317,
+              "pct_of_cluster": 24.46
+            },
+            {
+              "genre": "Independent Movies",
+              "count": 283,
+              "pct_of_cluster": 21.84
+            },
+            {
+              "genre": "Documentaries",
+              "count": 225,
+              "pct_of_cluster": 17.36
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 1296,
+              "pct": 100.0
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 390,
+              "pct": 30.09
+            },
+            {
+              "name": "India",
+              "count": 133,
+              "pct": 10.26
+            },
+            {
+              "name": "Spain",
+              "count": 83,
+              "pct": 6.4
+            },
+            {
+              "name": "United Kingdom",
+              "count": 83,
+              "pct": 6.4
+            },
+            {
+              "name": "France",
+              "count": 56,
+              "pct": 4.32
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.6,
+            "median": 2017,
+            "min": 2008,
+            "max": 2019,
+            "q25": 2016,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": {
+            "count": 1296,
+            "mean": 99.8,
+            "median": 98.0,
+            "q25": 90.0,
+            "q75": 108.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s5530",
+              "title": "Slam",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "99 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Italy"
+            },
+            {
+              "show_id": "s4883",
+              "title": "Thi Mai",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "99 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Spain"
+            },
+            {
+              "show_id": "s2192",
+              "title": "Retablo",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "102 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Peru"
+            },
+            {
+              "show_id": "s3626",
+              "title": "No One Will Ever Know",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "102 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Mexico"
+            },
+            {
+              "show_id": "s4199",
+              "title": "All of You",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "104 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "Philippines"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 5,
+          "size": 575,
+          "pct_of_scope": 9.39,
+          "type_composition": {
+            "Movie": {
+              "count": 575,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 446,
+              "pct_of_cluster": 77.57
+            },
+            {
+              "genre": "Dramas",
+              "count": 404,
+              "pct_of_cluster": 70.26
+            },
+            {
+              "genre": "Comedies",
+              "count": 176,
+              "pct_of_cluster": 30.61
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 147,
+              "pct_of_cluster": 25.57
+            },
+            {
+              "genre": "Music & Musicals",
+              "count": 86,
+              "pct_of_cluster": 14.96
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 302,
+              "pct": 52.52
+            },
+            {
+              "name": "TV-MA",
+              "count": 77,
+              "pct": 13.39
+            },
+            {
+              "name": "TV-PG",
+              "count": 70,
+              "pct": 12.17
+            },
+            {
+              "name": "R",
+              "count": 53,
+              "pct": 9.22
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "India",
+              "count": 360,
+              "pct": 62.61
+            },
+            {
+              "name": "United States",
+              "count": 88,
+              "pct": 15.3
+            },
+            {
+              "name": "Not Given",
+              "count": 23,
+              "pct": 4.0
+            },
+            {
+              "name": "United Kingdom",
+              "count": 22,
+              "pct": 3.83
+            },
+            {
+              "name": "Egypt",
+              "count": 11,
+              "pct": 1.91
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2005.2,
+            "median": 2009,
+            "min": 1959,
+            "max": 2021,
+            "q25": 2002,
+            "q75": 2014
+          },
+          "movie_duration_min_stats": {
+            "count": 575,
+            "mean": 150.8,
+            "median": 146.0,
+            "q25": 136.0,
+            "q75": 161.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s4580",
+              "title": "Kismat Konnection",
+              "type": "Movie",
+              "release_year": 2008,
+              "rating": "TV-14",
+              "duration": "145 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s7806",
+              "title": "Pyaar Ka Punchnama",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "149 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s3150",
+              "title": "Zindagi Na Milegi Dobara",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "154 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s6734",
+              "title": "Fakta Ladh Mhana",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "150 min",
+              "listed_in": "Action & Adventure, Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s218",
+              "title": "The Dirty Picture",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "145 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            }
+          ]
+        },
+        {
+          "model": "movie_stratified_k7",
+          "cluster_id": 6,
+          "size": 1094,
+          "pct_of_scope": 17.86,
+          "type_composition": {
+            "Movie": {
+              "count": 1094,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Dramas",
+              "count": 476,
+              "pct_of_cluster": 43.51
+            },
+            {
+              "genre": "Comedies",
+              "count": 303,
+              "pct_of_cluster": 27.7
+            },
+            {
+              "genre": "International Movies",
+              "count": 261,
+              "pct_of_cluster": 23.86
+            },
+            {
+              "genre": "Independent Movies",
+              "count": 207,
+              "pct_of_cluster": 18.92
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 183,
+              "pct_of_cluster": 16.73
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "R",
+              "count": 449,
+              "pct": 41.04
+            },
+            {
+              "name": "TV-PG",
+              "count": 231,
+              "pct": 21.12
+            },
+            {
+              "name": "PG-13",
+              "count": 178,
+              "pct": 16.27
+            },
+            {
+              "name": "PG",
+              "count": 113,
+              "pct": 10.33
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 576,
+              "pct": 52.65
+            },
+            {
+              "name": "United Kingdom",
+              "count": 118,
+              "pct": 10.79
+            },
+            {
+              "name": "Canada",
+              "count": 70,
+              "pct": 6.4
+            },
+            {
+              "name": "India",
+              "count": 66,
+              "pct": 6.03
+            },
+            {
+              "name": "France",
+              "count": 27,
+              "pct": 2.47
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2015.9,
+            "median": 2016,
+            "min": 2010,
+            "max": 2019,
+            "q25": 2014,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": {
+            "count": 1094,
+            "mean": 100.4,
+            "median": 97.0,
+            "q25": 90.0,
+            "q75": 109.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s8141",
+              "title": "Swiss Army Man",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "R",
+              "duration": "97 min",
+              "listed_in": "Comedies, Dramas, Independent Movies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s3308",
+              "title": "The Lovers",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "R",
+              "duration": "98 min",
+              "listed_in": "Comedies, Dramas, Independent Movies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s353",
+              "title": "The Edge of Seventeen",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "R",
+              "duration": "105 min",
+              "listed_in": "Comedies, Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s6317",
+              "title": "Bitch",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "R",
+              "duration": "97 min",
+              "listed_in": "Comedies, Dramas, Independent Movies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s8619",
+              "title": "Trash Fire",
+              "type": "Movie",
+              "release_year": 2016,
+              "rating": "R",
+              "duration": "94 min",
+              "listed_in": "Comedies, Dramas, Independent Movies",
+              "country": "United States"
+            }
+          ]
+        }
+      ]
+    },
+    "tv_stratified_k5": {
+      "metadata": {
+        "artifact_name": "tv_stratified_k5",
+        "experiment_name": "B2_tv_stratified_core",
+        "role": "Primary TV Show-Stratified Model",
+        "scope": "tv_show",
+        "k": 5,
+        "n_samples": 2664,
+        "n_features": 31,
+        "feature_names": [
+          "genre_Anime Series",
+          "genre_British TV Shows",
+          "genre_Classic & Cult TV",
+          "genre_Crime TV Shows",
+          "genre_Docuseries",
+          "genre_International TV Shows",
+          "genre_Kids' TV",
+          "genre_Korean TV Shows",
+          "genre_Reality TV",
+          "genre_Romantic TV Shows",
+          "genre_Science & Nature TV",
+          "genre_Spanish-Language TV Shows",
+          "genre_Stand-Up Comedy & Talk Shows",
+          "genre_TV Action & Adventure",
+          "genre_TV Comedies",
+          "genre_TV Dramas",
+          "genre_TV Horror",
+          "genre_TV Mysteries",
+          "genre_TV Sci-Fi & Fantasy",
+          "genre_TV Shows",
+          "genre_TV Thrillers",
+          "genre_Teen TV Shows",
+          "rating_Other",
+          "rating_TV-14",
+          "rating_TV-G",
+          "rating_TV-MA",
+          "rating_TV-PG",
+          "rating_TV-Y",
+          "rating_TV-Y7",
+          "release_year_log_age",
+          "tv_seasons_z"
+        ],
+        "block_slices": {
+          "genres": [
+            0,
+            22
+          ],
+          "rating": [
+            22,
+            29
+          ],
+          "release_year": [
+            29,
+            30
+          ],
+          "duration": [
+            30,
+            31
+          ]
+        },
+        "inertia": 5009.2,
+        "full_dataset_silhouette": 0.1857,
+        "davies_bouldin": 1.6793,
+        "calinski_harabasz": 572.82,
+        "seed_ari_42_vs_123": 1.0,
+        "seed_ari_42_vs_2026": 0.9985,
+        "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3"
+      },
+      "model_path": "models/tv_stratified_k5.joblib",
+      "assignments_path": "outputs/cluster_assignments_tv_stratified_k5.csv",
+      "profiles": [
+        {
+          "model": "tv_stratified_k5",
+          "cluster_id": 0,
+          "size": 227,
+          "pct_of_scope": 8.52,
+          "type_composition": {
+            "TV Show": {
+              "count": 227,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "TV Comedies",
+              "count": 86,
+              "pct_of_cluster": 37.89
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 82,
+              "pct_of_cluster": 36.12
+            },
+            {
+              "genre": "Kids' TV",
+              "count": 47,
+              "pct_of_cluster": 20.7
+            },
+            {
+              "genre": "International TV Shows",
+              "count": 47,
+              "pct_of_cluster": 20.7
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 36,
+              "pct_of_cluster": 15.86
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 84,
+              "pct": 37.0
+            },
+            {
+              "name": "TV-MA",
+              "count": 74,
+              "pct": 32.6
+            },
+            {
+              "name": "TV-PG",
+              "count": 24,
+              "pct": 10.57
+            },
+            {
+              "name": "TV-Y7",
+              "count": 20,
+              "pct": 8.81
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 146,
+              "pct": 64.32
+            },
+            {
+              "name": "United Kingdom",
+              "count": 24,
+              "pct": 10.57
+            },
+            {
+              "name": "Canada",
+              "count": 16,
+              "pct": 7.05
+            },
+            {
+              "name": "Japan",
+              "count": 8,
+              "pct": 3.52
+            },
+            {
+              "name": "Australia",
+              "count": 6,
+              "pct": 2.64
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2014.9,
+            "median": 2017,
+            "min": 1967,
+            "max": 2021,
+            "q25": 2015,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 227,
+            "mean": 5.87,
+            "median": 5.0,
+            "max": 17,
+            "one_season_pct": 0.0
+          },
+          "representative_titles": [
+            {
+              "show_id": "s6743",
+              "title": "Father Brown",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "British TV Shows, Crime TV Shows, TV Dramas",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s668",
+              "title": "Glee",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "TV Comedies, TV Dramas, Teen TV Shows",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5166",
+              "title": "Longmire",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "6 Seasons",
+              "listed_in": "Crime TV Shows, TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s2719",
+              "title": "Community",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "TV Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s7857",
+              "title": "Republic of Doyle",
+              "type": "TV Show",
+              "release_year": 2014,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "Crime TV Shows, TV Comedies, TV Dramas",
+              "country": "Canada"
+            }
+          ]
+        },
+        {
+          "model": "tv_stratified_k5",
+          "cluster_id": 1,
+          "size": 557,
+          "pct_of_scope": 20.91,
+          "type_composition": {
+            "TV Show": {
+              "count": 557,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Kids' TV",
+              "count": 306,
+              "pct_of_cluster": 54.94
+            },
+            {
+              "genre": "International TV Shows",
+              "count": 136,
+              "pct_of_cluster": 24.42
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 104,
+              "pct_of_cluster": 18.67
+            },
+            {
+              "genre": "Docuseries",
+              "count": 93,
+              "pct_of_cluster": 16.7
+            },
+            {
+              "genre": "British TV Shows",
+              "count": 76,
+              "pct_of_cluster": 13.64
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-PG",
+              "count": 242,
+              "pct": 43.45
+            },
+            {
+              "name": "TV-Y7",
+              "count": 132,
+              "pct": 23.7
+            },
+            {
+              "name": "TV-Y",
+              "count": 120,
+              "pct": 21.54
+            },
+            {
+              "name": "TV-G",
+              "count": 51,
+              "pct": 9.16
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 176,
+              "pct": 31.6
+            },
+            {
+              "name": "Pakistan",
+              "count": 92,
+              "pct": 16.52
+            },
+            {
+              "name": "United Kingdom",
+              "count": 77,
+              "pct": 13.82
+            },
+            {
+              "name": "Japan",
+              "count": 37,
+              "pct": 6.64
+            },
+            {
+              "name": "Canada",
+              "count": 30,
+              "pct": 5.39
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2014.2,
+            "median": 2016,
+            "min": 1945,
+            "max": 2019,
+            "q25": 2013,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 557,
+            "mean": 1.41,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 68.9
+          },
+          "representative_titles": [
+            {
+              "show_id": "s4364",
+              "title": "Minecraft: Story Mode",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-PG",
+              "duration": "1 Season",
+              "listed_in": "Kids' TV",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5896",
+              "title": "Wakfu: The Quest for the Six Eliatrope Dofus",
+              "type": "TV Show",
+              "release_year": 2014,
+              "rating": "TV-PG",
+              "duration": "1 Season",
+              "listed_in": "Kids' TV",
+              "country": "Pakistan"
+            },
+            {
+              "show_id": "s6390",
+              "title": "Bure Kaam Bura Natija, Kyun Bhai Chacha Haan Bhatija",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-PG",
+              "duration": "1 Season",
+              "listed_in": "Kids' TV",
+              "country": "Pakistan"
+            },
+            {
+              "show_id": "s3942",
+              "title": "Rimba Racer",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-PG",
+              "duration": "1 Season",
+              "listed_in": "Kids' TV",
+              "country": "Malaysia"
+            },
+            {
+              "show_id": "s3305",
+              "title": "Sam & Cat",
+              "type": "TV Show",
+              "release_year": 2014,
+              "rating": "TV-PG",
+              "duration": "2 Seasons",
+              "listed_in": "Kids' TV, TV Comedies",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "tv_stratified_k5",
+          "cluster_id": 2,
+          "size": 674,
+          "pct_of_scope": 25.3,
+          "type_composition": {
+            "TV Show": {
+              "count": 674,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International TV Shows",
+              "count": 448,
+              "pct_of_cluster": 66.47
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 252,
+              "pct_of_cluster": 37.39
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 222,
+              "pct_of_cluster": 32.94
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 143,
+              "pct_of_cluster": 21.22
+            },
+            {
+              "genre": "Docuseries",
+              "count": 100,
+              "pct_of_cluster": 14.84
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 674,
+              "pct": 100.0
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 182,
+              "pct": 27.0
+            },
+            {
+              "name": "United Kingdom",
+              "count": 70,
+              "pct": 10.39
+            },
+            {
+              "name": "Pakistan",
+              "count": 62,
+              "pct": 9.2
+            },
+            {
+              "name": "Japan",
+              "count": 49,
+              "pct": 7.27
+            },
+            {
+              "name": "South Korea",
+              "count": 39,
+              "pct": 5.79
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2016.8,
+            "median": 2018,
+            "min": 1999,
+            "max": 2019,
+            "q25": 2016,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 674,
+            "mean": 1.37,
+            "median": 1.0,
+            "max": 3,
+            "one_season_pct": 72.7
+          },
+          "representative_titles": [
+            {
+              "show_id": "s7863",
+              "title": "Revenge",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "Crime TV Shows, International TV Shows, TV Dramas",
+              "country": "Pakistan"
+            },
+            {
+              "show_id": "s3745",
+              "title": "Unit 42",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "Crime TV Shows, International TV Shows, TV Dramas",
+              "country": "Belgium"
+            },
+            {
+              "show_id": "s4998",
+              "title": "Borderliner",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "Crime TV Shows, International TV Shows, TV Dramas",
+              "country": "Norway"
+            },
+            {
+              "show_id": "s5005",
+              "title": "21 Thunder",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "Crime TV Shows, International TV Shows, TV Dramas",
+              "country": "Canada"
+            },
+            {
+              "show_id": "s5186",
+              "title": "Alias Grace",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "Crime TV Shows, International TV Shows, TV Dramas",
+              "country": "Canada"
+            }
+          ]
+        },
+        {
+          "model": "tv_stratified_k5",
+          "cluster_id": 3,
+          "size": 499,
+          "pct_of_scope": 18.73,
+          "type_composition": {
+            "TV Show": {
+              "count": 499,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International TV Shows",
+              "count": 362,
+              "pct_of_cluster": 72.55
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 183,
+              "pct_of_cluster": 36.67
+            },
+            {
+              "genre": "Romantic TV Shows",
+              "count": 149,
+              "pct_of_cluster": 29.86
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 81,
+              "pct_of_cluster": 16.23
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 77,
+              "pct_of_cluster": 15.43
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 499,
+              "pct": 100.0
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 102,
+              "pct": 20.44
+            },
+            {
+              "name": "Pakistan",
+              "count": 75,
+              "pct": 15.03
+            },
+            {
+              "name": "South Korea",
+              "count": 61,
+              "pct": 12.22
+            },
+            {
+              "name": "Japan",
+              "count": 55,
+              "pct": 11.02
+            },
+            {
+              "name": "Taiwan",
+              "count": 35,
+              "pct": 7.01
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2014.6,
+            "median": 2016,
+            "min": 1925,
+            "max": 2019,
+            "q25": 2014,
+            "q75": 2018
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 499,
+            "mean": 1.2,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 84.6
+          },
+          "representative_titles": [
+            {
+              "show_id": "s7215",
+              "title": "Kiss The Series",
+              "type": "TV Show",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, Romantic TV Shows, TV Dramas",
+              "country": "Pakistan"
+            },
+            {
+              "show_id": "s3840",
+              "title": "The Princess Weiyoung",
+              "type": "TV Show",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, Romantic TV Shows, TV Dramas",
+              "country": "China"
+            },
+            {
+              "show_id": "s4273",
+              "title": "Love @ Seventeen",
+              "type": "TV Show",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, Romantic TV Shows, TV Dramas",
+              "country": "Taiwan"
+            },
+            {
+              "show_id": "s4985",
+              "title": "Secret of the Nile",
+              "type": "TV Show",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, Romantic TV Shows, TV Dramas",
+              "country": "Egypt"
+            },
+            {
+              "show_id": "s3846",
+              "title": "Cinta 100KG",
+              "type": "TV Show",
+              "release_year": 2016,
+              "rating": "TV-14",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, Romantic TV Shows, TV Dramas",
+              "country": "Pakistan"
+            }
+          ]
+        },
+        {
+          "model": "tv_stratified_k5",
+          "cluster_id": 4,
+          "size": 707,
+          "pct_of_scope": 26.54,
+          "type_composition": {
+            "TV Show": {
+              "count": 707,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International TV Shows",
+              "count": 356,
+              "pct_of_cluster": 50.35
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 198,
+              "pct_of_cluster": 28.01
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 159,
+              "pct_of_cluster": 22.49
+            },
+            {
+              "genre": "Docuseries",
+              "count": 128,
+              "pct_of_cluster": 18.1
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 127,
+              "pct_of_cluster": 17.96
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 390,
+              "pct": 55.16
+            },
+            {
+              "name": "TV-14",
+              "count": 147,
+              "pct": 20.79
+            },
+            {
+              "name": "TV-PG",
+              "count": 55,
+              "pct": 7.78
+            },
+            {
+              "name": "TV-Y7",
+              "count": 42,
+              "pct": 5.94
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 239,
+              "pct": 33.8
+            },
+            {
+              "name": "Pakistan",
+              "count": 116,
+              "pct": 16.41
+            },
+            {
+              "name": "United Kingdom",
+              "count": 48,
+              "pct": 6.79
+            },
+            {
+              "name": "South Korea",
+              "count": 38,
+              "pct": 5.37
+            },
+            {
+              "name": "India",
+              "count": 25,
+              "pct": 3.54
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2020.4,
+            "median": 2020,
+            "min": 2019,
+            "max": 2021,
+            "q25": 2020,
+            "q75": 2021
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 707,
+            "mean": 1.45,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 70.0
+          },
+          "representative_titles": [
+            {
+              "show_id": "s1989",
+              "title": "The Last Word",
+              "type": "TV Show",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "Germany"
+            },
+            {
+              "show_id": "s2087",
+              "title": "Masaba Masaba",
+              "type": "TV Show",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "India"
+            },
+            {
+              "show_id": "s588",
+              "title": "Quarantine Tales",
+              "type": "TV Show",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "Not Given"
+            },
+            {
+              "show_id": "s1536",
+              "title": "How To Ruin Christmas",
+              "type": "TV Show",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "South Africa"
+            },
+            {
+              "show_id": "s2009",
+              "title": "Family Business",
+              "type": "TV Show",
+              "release_year": 2020,
+              "rating": "TV-MA",
+              "duration": "2 Seasons",
+              "listed_in": "International TV Shows, TV Comedies, TV Dramas",
+              "country": "France"
+            }
+          ]
+        }
+      ]
+    },
+    "unified_core_country_k6": {
+      "metadata": {
+        "artifact_name": "unified_core_country_k6",
+        "experiment_name": "A4_unified_core_country_g20",
+        "role": "Ablation Comparison Model (Unified + Country)",
+        "scope": "unified",
+        "k": 6,
+        "n_samples": 8790,
+        "n_features": 97,
+        "feature_names": [
+          "is_tv_or_movie_binary",
+          "genre_Action & Adventure",
+          "genre_Anime Features",
+          "genre_Anime Series",
+          "genre_British TV Shows",
+          "genre_Children & Family Movies",
+          "genre_Classic & Cult TV",
+          "genre_Classic Movies",
+          "genre_Comedies",
+          "genre_Crime TV Shows",
+          "genre_Cult Movies",
+          "genre_Documentaries",
+          "genre_Docuseries",
+          "genre_Dramas",
+          "genre_Faith & Spirituality",
+          "genre_Horror Movies",
+          "genre_Independent Movies",
+          "genre_International Movies",
+          "genre_International TV Shows",
+          "genre_Kids' TV",
+          "genre_Korean TV Shows",
+          "genre_LGBTQ Movies",
+          "genre_Movies",
+          "genre_Music & Musicals",
+          "genre_Reality TV",
+          "genre_Romantic Movies",
+          "genre_Romantic TV Shows",
+          "genre_Sci-Fi & Fantasy",
+          "genre_Science & Nature TV",
+          "genre_Spanish-Language TV Shows",
+          "genre_Sports Movies",
+          "genre_Stand-Up Comedy",
+          "genre_Stand-Up Comedy & Talk Shows",
+          "genre_TV Action & Adventure",
+          "genre_TV Comedies",
+          "genre_TV Dramas",
+          "genre_TV Horror",
+          "genre_TV Mysteries",
+          "genre_TV Sci-Fi & Fantasy",
+          "genre_TV Shows",
+          "genre_TV Thrillers",
+          "genre_Teen TV Shows",
+          "genre_Thrillers",
+          "rating_G",
+          "rating_NR",
+          "rating_Other",
+          "rating_PG",
+          "rating_PG-13",
+          "rating_R",
+          "rating_TV-14",
+          "rating_TV-G",
+          "rating_TV-MA",
+          "rating_TV-PG",
+          "rating_TV-Y",
+          "rating_TV-Y7",
+          "release_year_log_age",
+          "movie_duration_min_z",
+          "tv_seasons_z",
+          "country_Argentina",
+          "country_Australia",
+          "country_Brazil",
+          "country_Canada",
+          "country_Chile",
+          "country_China",
+          "country_Colombia",
+          "country_Denmark",
+          "country_Egypt",
+          "country_France",
+          "country_Germany",
+          "country_Hong Kong",
+          "country_India",
+          "country_Indonesia",
+          "country_Ireland",
+          "country_Israel",
+          "country_Italy",
+          "country_Japan",
+          "country_Lebanon",
+          "country_Malaysia",
+          "country_Mexico",
+          "country_Netherlands",
+          "country_Nigeria",
+          "country_Norway",
+          "country_Not Given",
+          "country_Other",
+          "country_Pakistan",
+          "country_Philippines",
+          "country_Poland",
+          "country_Singapore",
+          "country_South Africa",
+          "country_South Korea",
+          "country_Spain",
+          "country_Taiwan",
+          "country_Thailand",
+          "country_Turkey",
+          "country_United Arab Emirates",
+          "country_United Kingdom",
+          "country_United States"
+        ],
+        "block_slices": {
+          "type": [
+            0,
+            1
+          ],
+          "genres": [
+            1,
+            43
+          ],
+          "rating": [
+            43,
+            55
+          ],
+          "release_year": [
+            55,
+            56
+          ],
+          "duration": [
+            56,
+            58
+          ],
+          "country": [
+            58,
+            97
+          ]
+        },
+        "inertia": 34396.22,
+        "full_dataset_silhouette": 0.1174,
+        "davies_bouldin": 2.0757,
+        "calinski_harabasz": 809.34,
+        "seed_ari_42_vs_123": 0.9488,
+        "seed_ari_42_vs_2026": 0.9836,
+        "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3"
+      },
+      "model_path": "models/unified_core_country_k6.joblib",
+      "assignments_path": "outputs/cluster_assignments_unified_core_country_k6.csv",
+      "profiles": [
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 0,
+          "size": 1679,
+          "pct_of_scope": 19.1,
+          "type_composition": {
+            "Movie": {
+              "count": 1679,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Documentaries",
+              "count": 586,
+              "pct_of_cluster": 34.9
+            },
+            {
+              "genre": "Children & Family Movies",
+              "count": 373,
+              "pct_of_cluster": 22.22
+            },
+            {
+              "genre": "Stand-Up Comedy",
+              "count": 315,
+              "pct_of_cluster": 18.76
+            },
+            {
+              "genre": "Comedies",
+              "count": 241,
+              "pct_of_cluster": 14.35
+            },
+            {
+              "genre": "International Movies",
+              "count": 165,
+              "pct_of_cluster": 9.83
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 680,
+              "pct": 40.5
+            },
+            {
+              "name": "TV-14",
+              "count": 249,
+              "pct": 14.83
+            },
+            {
+              "name": "TV-PG",
+              "count": 211,
+              "pct": 12.57
+            },
+            {
+              "name": "TV-Y7",
+              "count": 126,
+              "pct": 7.5
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 1051,
+              "pct": 62.6
+            },
+            {
+              "name": "United Kingdom",
+              "count": 115,
+              "pct": 6.85
+            },
+            {
+              "name": "Not Given",
+              "count": 101,
+              "pct": 6.02
+            },
+            {
+              "name": "Canada",
+              "count": 74,
+              "pct": 4.41
+            },
+            {
+              "name": "India",
+              "count": 59,
+              "pct": 3.51
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2017.1,
+            "median": 2017,
+            "min": 1990,
+            "max": 2021,
+            "q25": 2016,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": {
+            "count": 1679,
+            "mean": 71.0,
+            "median": 75.0,
+            "q25": 59.0,
+            "q75": 88.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s8211",
+              "title": "The Bill Murray Stories: Life Lessons Learned From a Mythical Man",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "72 min",
+              "listed_in": "Documentaries",
+              "country": "United States"
+            },
+            {
+              "show_id": "s4654",
+              "title": "City of Joy",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "77 min",
+              "listed_in": "Documentaries",
+              "country": "United States"
+            },
+            {
+              "show_id": "s6746",
+              "title": "Feel Rich",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "70 min",
+              "listed_in": "Documentaries",
+              "country": "United States"
+            },
+            {
+              "show_id": "s6392",
+              "title": "Burlesque: Heart of the Glitter Tribe",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "76 min",
+              "listed_in": "Documentaries",
+              "country": "United States"
+            },
+            {
+              "show_id": "s7887",
+              "title": "Roll Red Roll",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "80 min",
+              "listed_in": "Documentaries",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 1,
+          "size": 2292,
+          "pct_of_scope": 26.08,
+          "type_composition": {
+            "Movie": {
+              "count": 2292,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 1646,
+              "pct_of_cluster": 71.82
+            },
+            {
+              "genre": "Dramas",
+              "count": 1294,
+              "pct_of_cluster": 56.46
+            },
+            {
+              "genre": "Comedies",
+              "count": 655,
+              "pct_of_cluster": 28.58
+            },
+            {
+              "genre": "Independent Movies",
+              "count": 427,
+              "pct_of_cluster": 18.63
+            },
+            {
+              "genre": "Thrillers",
+              "count": 297,
+              "pct_of_cluster": 12.96
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 1158,
+              "pct": 50.52
+            },
+            {
+              "name": "TV-14",
+              "count": 542,
+              "pct": 23.65
+            },
+            {
+              "name": "R",
+              "count": 224,
+              "pct": 9.77
+            },
+            {
+              "name": "TV-PG",
+              "count": 165,
+              "pct": 7.2
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 362,
+              "pct": 15.79
+            },
+            {
+              "name": "India",
+              "count": 313,
+              "pct": 13.66
+            },
+            {
+              "name": "United Kingdom",
+              "count": 172,
+              "pct": 7.5
+            },
+            {
+              "name": "Not Given",
+              "count": 124,
+              "pct": 5.41
+            },
+            {
+              "name": "Spain",
+              "count": 118,
+              "pct": 5.15
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2017.7,
+            "median": 2018,
+            "min": 2010,
+            "max": 2021,
+            "q25": 2016,
+            "q75": 2019
+          },
+          "movie_duration_min_stats": {
+            "count": 2292,
+            "mean": 104.7,
+            "median": 103.0,
+            "q25": 95.0,
+            "q75": 113.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s3791",
+              "title": "Mere Pyare Prime Minister",
+              "type": "Movie",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "103 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s4886",
+              "title": "Ajji",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "105 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s8365",
+              "title": "The Intent 2: The Come Up",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "103 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "United Kingdom"
+            },
+            {
+              "show_id": "s7926",
+              "title": "Samantaral",
+              "type": "Movie",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "110 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s4083",
+              "title": "The Photographer Of Mauthausen",
+              "type": "Movie",
+              "release_year": 2018,
+              "rating": "TV-MA",
+              "duration": "110 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "Spain"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 2,
+          "size": 245,
+          "pct_of_scope": 2.79,
+          "type_composition": {
+            "TV Show": {
+              "count": 245,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "TV Dramas",
+              "count": 90,
+              "pct_of_cluster": 36.73
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 88,
+              "pct_of_cluster": 35.92
+            },
+            {
+              "genre": "Kids' TV",
+              "count": 55,
+              "pct_of_cluster": 22.45
+            },
+            {
+              "genre": "International TV Shows",
+              "count": 52,
+              "pct_of_cluster": 21.22
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 37,
+              "pct_of_cluster": 15.1
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 84,
+              "pct": 34.29
+            },
+            {
+              "name": "TV-MA",
+              "count": 84,
+              "pct": 34.29
+            },
+            {
+              "name": "TV-PG",
+              "count": 25,
+              "pct": 10.2
+            },
+            {
+              "name": "TV-Y7",
+              "count": 24,
+              "pct": 9.8
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 157,
+              "pct": 64.08
+            },
+            {
+              "name": "United Kingdom",
+              "count": 28,
+              "pct": 11.43
+            },
+            {
+              "name": "Canada",
+              "count": 18,
+              "pct": 7.35
+            },
+            {
+              "name": "Japan",
+              "count": 7,
+              "pct": 2.86
+            },
+            {
+              "name": "Pakistan",
+              "count": 6,
+              "pct": 2.45
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2015.6,
+            "median": 2018,
+            "min": 1967,
+            "max": 2021,
+            "q25": 2015,
+            "q75": 2020
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 245,
+            "mean": 5.73,
+            "median": 5.0,
+            "max": 17,
+            "one_season_pct": 0.0
+          },
+          "representative_titles": [
+            {
+              "show_id": "s8312",
+              "title": "The Fosters",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "5 Seasons",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5422",
+              "title": "Young & Hungry",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-14",
+              "duration": "5 Seasons",
+              "listed_in": "TV Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s426",
+              "title": "Chicago Med",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-14",
+              "duration": "5 Seasons",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s4846",
+              "title": "Arrested Development",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "5 Seasons",
+              "listed_in": "TV Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s2719",
+              "title": "Community",
+              "type": "TV Show",
+              "release_year": 2015,
+              "rating": "TV-14",
+              "duration": "6 Seasons",
+              "listed_in": "TV Comedies",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 3,
+          "size": 1518,
+          "pct_of_scope": 17.27,
+          "type_composition": {
+            "Movie": {
+              "count": 1337,
+              "pct": 88.08
+            },
+            "TV Show": {
+              "count": 181,
+              "pct": 11.92
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "Comedies",
+              "count": 486,
+              "pct_of_cluster": 32.02
+            },
+            {
+              "genre": "Dramas",
+              "count": 456,
+              "pct_of_cluster": 30.04
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 345,
+              "pct_of_cluster": 22.73
+            },
+            {
+              "genre": "International Movies",
+              "count": 210,
+              "pct_of_cluster": 13.83
+            },
+            {
+              "genre": "Independent Movies",
+              "count": 186,
+              "pct_of_cluster": 12.25
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "R",
+              "count": 471,
+              "pct": 31.03
+            },
+            {
+              "name": "PG-13",
+              "count": 328,
+              "pct": 21.61
+            },
+            {
+              "name": "PG",
+              "count": 177,
+              "pct": 11.66
+            },
+            {
+              "name": "TV-14",
+              "count": 165,
+              "pct": 10.87
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 1039,
+              "pct": 68.45
+            },
+            {
+              "name": "United Kingdom",
+              "count": 95,
+              "pct": 6.26
+            },
+            {
+              "name": "Hong Kong",
+              "count": 49,
+              "pct": 3.23
+            },
+            {
+              "name": "Japan",
+              "count": 48,
+              "pct": 3.16
+            },
+            {
+              "name": "Canada",
+              "count": 40,
+              "pct": 2.64
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2003.7,
+            "median": 2008,
+            "min": 1925,
+            "max": 2017,
+            "q25": 1999,
+            "q75": 2012
+          },
+          "movie_duration_min_stats": {
+            "count": 1337,
+            "mean": 101.1,
+            "median": 100.0,
+            "q25": 91.0,
+            "q75": 111.0
+          },
+          "tv_seasons_stats": {
+            "count": 181,
+            "mean": 1.48,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 67.4
+          },
+          "representative_titles": [
+            {
+              "show_id": "s8088",
+              "title": "Step Brothers",
+              "type": "Movie",
+              "release_year": 2008,
+              "rating": "R",
+              "duration": "98 min",
+              "listed_in": "Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s3074",
+              "title": "Road Trip: Beer Pong",
+              "type": "Movie",
+              "release_year": 2009,
+              "rating": "R",
+              "duration": "97 min",
+              "listed_in": "Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s2073",
+              "title": "Sex Drive",
+              "type": "Movie",
+              "release_year": 2008,
+              "rating": "R",
+              "duration": "109 min",
+              "listed_in": "Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s8421",
+              "title": "The Men Who Stare at Goats",
+              "type": "Movie",
+              "release_year": 2009,
+              "rating": "R",
+              "duration": "94 min",
+              "listed_in": "Comedies",
+              "country": "United States"
+            },
+            {
+              "show_id": "s6584",
+              "title": "Death at a Funeral",
+              "type": "Movie",
+              "release_year": 2010,
+              "rating": "R",
+              "duration": "93 min",
+              "listed_in": "Comedies",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 4,
+          "size": 2238,
+          "pct_of_scope": 25.46,
+          "type_composition": {
+            "TV Show": {
+              "count": 2238,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International TV Shows",
+              "count": 1264,
+              "pct_of_cluster": 56.48
+            },
+            {
+              "genre": "TV Dramas",
+              "count": 659,
+              "pct_of_cluster": 29.45
+            },
+            {
+              "genre": "TV Comedies",
+              "count": 453,
+              "pct_of_cluster": 20.24
+            },
+            {
+              "genre": "Crime TV Shows",
+              "count": 423,
+              "pct_of_cluster": 18.9
+            },
+            {
+              "genre": "Docuseries",
+              "count": 356,
+              "pct_of_cluster": 15.91
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-MA",
+              "count": 1035,
+              "pct": 46.25
+            },
+            {
+              "name": "TV-14",
+              "count": 595,
+              "pct": 26.59
+            },
+            {
+              "name": "TV-PG",
+              "count": 265,
+              "pct": 11.84
+            },
+            {
+              "name": "TV-Y",
+              "count": 139,
+              "pct": 6.21
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "United States",
+              "count": 594,
+              "pct": 26.54
+            },
+            {
+              "name": "Pakistan",
+              "count": 333,
+              "pct": 14.88
+            },
+            {
+              "name": "United Kingdom",
+              "count": 206,
+              "pct": 9.2
+            },
+            {
+              "name": "South Korea",
+              "count": 163,
+              "pct": 7.28
+            },
+            {
+              "name": "Japan",
+              "count": 142,
+              "pct": 6.34
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2017.8,
+            "median": 2018,
+            "min": 2006,
+            "max": 2021,
+            "q25": 2016,
+            "q75": 2020
+          },
+          "movie_duration_min_stats": null,
+          "tv_seasons_stats": {
+            "count": 2238,
+            "mean": 1.34,
+            "median": 1.0,
+            "max": 4,
+            "one_season_pct": 74.6
+          },
+          "representative_titles": [
+            {
+              "show_id": "s3771",
+              "title": "Tales of the City",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s664",
+              "title": "Charit\u00e9 at War",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "International TV Shows, TV Dramas",
+              "country": "Pakistan"
+            },
+            {
+              "show_id": "s3598",
+              "title": "Knightfall",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "2 Seasons",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s675",
+              "title": "Pose",
+              "type": "TV Show",
+              "release_year": 2019,
+              "rating": "TV-MA",
+              "duration": "2 Seasons",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            },
+            {
+              "show_id": "s5160",
+              "title": "Godless",
+              "type": "TV Show",
+              "release_year": 2017,
+              "rating": "TV-MA",
+              "duration": "1 Season",
+              "listed_in": "TV Dramas",
+              "country": "United States"
+            }
+          ]
+        },
+        {
+          "model": "unified_core_country_k6",
+          "cluster_id": 5,
+          "size": 818,
+          "pct_of_scope": 9.31,
+          "type_composition": {
+            "Movie": {
+              "count": 818,
+              "pct": 100.0
+            }
+          },
+          "top_genres": [
+            {
+              "genre": "International Movies",
+              "count": 731,
+              "pct_of_cluster": 89.36
+            },
+            {
+              "genre": "Dramas",
+              "count": 571,
+              "pct_of_cluster": 69.8
+            },
+            {
+              "genre": "Comedies",
+              "count": 292,
+              "pct_of_cluster": 35.7
+            },
+            {
+              "genre": "Action & Adventure",
+              "count": 176,
+              "pct_of_cluster": 21.52
+            },
+            {
+              "genre": "Romantic Movies",
+              "count": 135,
+              "pct_of_cluster": 16.5
+            }
+          ],
+          "top_ratings": [
+            {
+              "name": "TV-14",
+              "count": 522,
+              "pct": 63.81
+            },
+            {
+              "name": "TV-MA",
+              "count": 116,
+              "pct": 14.18
+            },
+            {
+              "name": "TV-PG",
+              "count": 99,
+              "pct": 12.1
+            },
+            {
+              "name": "R",
+              "count": 35,
+              "pct": 4.28
+            }
+          ],
+          "top_countries": [
+            {
+              "name": "India",
+              "count": 588,
+              "pct": 71.88
+            },
+            {
+              "name": "United States",
+              "count": 37,
+              "pct": 4.52
+            },
+            {
+              "name": "Not Given",
+              "count": 25,
+              "pct": 3.06
+            },
+            {
+              "name": "Egypt",
+              "count": 25,
+              "pct": 3.06
+            },
+            {
+              "name": "United Kingdom",
+              "count": 22,
+              "pct": 2.69
+            }
+          ],
+          "release_year_stats": {
+            "mean": 2007.6,
+            "median": 2011,
+            "min": 1959,
+            "max": 2021,
+            "q25": 2005,
+            "q75": 2015
+          },
+          "movie_duration_min_stats": {
+            "count": 818,
+            "mean": 141.4,
+            "median": 137.0,
+            "q25": 126.0,
+            "q75": 154.0
+          },
+          "tv_seasons_stats": null,
+          "representative_titles": [
+            {
+              "show_id": "s4424",
+              "title": "ABCD: Any Body Can Dance",
+              "type": "Movie",
+              "release_year": 2013,
+              "rating": "TV-14",
+              "duration": "136 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s8000",
+              "title": "Shaurya: It Takes Courage to Make Right... Right",
+              "type": "Movie",
+              "release_year": 2008,
+              "rating": "TV-14",
+              "duration": "135 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s7116",
+              "title": "Jail",
+              "type": "Movie",
+              "release_year": 2009,
+              "rating": "TV-14",
+              "duration": "132 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s4562",
+              "title": "Delhi 6",
+              "type": "Movie",
+              "release_year": 2009,
+              "rating": "TV-14",
+              "duration": "128 min",
+              "listed_in": "Dramas, International Movies",
+              "country": "India"
+            },
+            {
+              "show_id": "s218",
+              "title": "The Dirty Picture",
+              "type": "Movie",
+              "release_year": 2011,
+              "rating": "TV-14",
+              "duration": "145 min",
+              "listed_in": "Comedies, Dramas, International Movies",
+              "country": "India"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "generated_plots": [
+    "outputs/cluster_size_distributions.png",
+    "outputs/unified_cluster_composition.png",
+    "outputs/cluster_profiles_heatmap.png",
+    "outputs/cluster_pca_svd_projection.png"
+  ],
+  "dataset_integrity_verified": true
+}

@@ -1,0 +1,571 @@
+{
+  "dataset_path": "dataset/Dataset.csv",
+  "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3",
+  "shape": {
+    "rows": 8790,
+    "columns": 10
+  },
+  "dtypes": {
+    "show_id": "str",
+    "type": "str",
+    "title": "str",
+    "director": "str",
+    "country": "str",
+    "date_added": "str",
+    "release_year": "int64",
+    "rating": "str",
+    "duration": "str",
+    "listed_in": "str"
+  },
+  "missing_and_placeholders": {
+    "show_id": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 8790
+    },
+    "type": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 2
+    },
+    "title": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {
+        "Unknown": 1
+      },
+      "nunique_raw": 8787
+    },
+    "director": {
+      "pandas_na_count": 0,
+      "placeholder_count": 2588,
+      "effective_missing_count": 2588,
+      "effective_missing_pct": 29.44,
+      "placeholder_tokens_detected": {
+        "Not Given": 2588
+      },
+      "nunique_raw": 4528
+    },
+    "country": {
+      "pandas_na_count": 0,
+      "placeholder_count": 287,
+      "effective_missing_count": 287,
+      "effective_missing_pct": 3.27,
+      "placeholder_tokens_detected": {
+        "Not Given": 287
+      },
+      "nunique_raw": 86
+    },
+    "date_added": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 1713
+    },
+    "release_year": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 74
+    },
+    "rating": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 14
+    },
+    "duration": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 220
+    },
+    "listed_in": {
+      "pandas_na_count": 0,
+      "placeholder_count": 0,
+      "effective_missing_count": 0,
+      "effective_missing_pct": 0.0,
+      "placeholder_tokens_detected": {},
+      "nunique_raw": 513
+    }
+  },
+  "director_missing_by_type": {
+    "Movie": {
+      "total": 6126,
+      "not_given_count": 173,
+      "not_given_pct": 2.82
+    },
+    "TV Show": {
+      "total": 2664,
+      "not_given_count": 2415,
+      "not_given_pct": 90.65
+    }
+  },
+  "country_missing_by_type": {
+    "Movie": {
+      "total": 6126,
+      "not_given_count": 257,
+      "not_given_pct": 4.2
+    },
+    "TV Show": {
+      "total": 2664,
+      "not_given_count": 30,
+      "not_given_pct": 1.13
+    }
+  },
+  "duplicates": {
+    "exact_row_duplicates": 0,
+    "duplicate_show_id": 0,
+    "duplicate_title_raw": 3,
+    "duplicate_title_normalized": 9,
+    "repeated_title_groups": [
+      {
+        "normalized_title": "15-aug",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s3963",
+            "type": "Movie",
+            "title": "15-Aug",
+            "director": "Swapnaneel Jayakar",
+            "country": "India",
+            "date_added": "3/29/2019",
+            "release_year": 2019,
+            "rating": "TV-14",
+            "duration": "124 min"
+          },
+          {
+            "show_id": "s5967",
+            "type": "Movie",
+            "title": "15-Aug",
+            "director": "Swapnaneel Jayakar",
+            "country": "India",
+            "date_added": "3/29/2019",
+            "release_year": 2019,
+            "rating": "TV-14",
+            "duration": "124 min"
+          }
+        ]
+      },
+      {
+        "normalized_title": "22-jul",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s4523",
+            "type": "Movie",
+            "title": "22-Jul",
+            "director": "Paul Greengrass",
+            "country": "Norway",
+            "date_added": "10/10/2018",
+            "release_year": 2018,
+            "rating": "R",
+            "duration": "144 min"
+          },
+          {
+            "show_id": "s5966",
+            "type": "Movie",
+            "title": "22-Jul",
+            "director": "Paul Greengrass",
+            "country": "Norway",
+            "date_added": "10/10/2018",
+            "release_year": 2018,
+            "rating": "R",
+            "duration": "144 min"
+          }
+        ]
+      },
+      {
+        "normalized_title": "9-feb",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s3997",
+            "type": "TV Show",
+            "title": "9-Feb",
+            "director": "Not Given",
+            "country": "Pakistan",
+            "date_added": "3/20/2019",
+            "release_year": 2018,
+            "rating": "TV-14",
+            "duration": "1 Season"
+          },
+          {
+            "show_id": "s5965",
+            "type": "TV Show",
+            "title": "9-Feb",
+            "director": "Not Given",
+            "country": "Pakistan",
+            "date_added": "3/20/2019",
+            "release_year": 2018,
+            "rating": "TV-14",
+            "duration": "1 Season"
+          }
+        ]
+      },
+      {
+        "normalized_title": "consequences",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s3372",
+            "type": "Movie",
+            "title": "Consequences",
+            "director": "Ozan A\u00e7\u0131ktan",
+            "country": "Turkey",
+            "date_added": "10/25/2019",
+            "release_year": 2014,
+            "rating": "TV-MA",
+            "duration": "106 min"
+          },
+          {
+            "show_id": "s6530",
+            "type": "Movie",
+            "title": "Consequences\u00a0",
+            "director": "Ozan A\u00e7\u0131ktan",
+            "country": "Turkey",
+            "date_added": "10/25/2019",
+            "release_year": 2014,
+            "rating": "TV-MA",
+            "duration": "106 min"
+          }
+        ]
+      },
+      {
+        "normalized_title": "death note",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s5319",
+            "type": "Movie",
+            "title": "Death Note",
+            "director": "Adam Wingard",
+            "country": "United States",
+            "date_added": "8/25/2017",
+            "release_year": 2017,
+            "rating": "TV-MA",
+            "duration": "100 min"
+          },
+          {
+            "show_id": "s5752",
+            "type": "TV Show",
+            "title": "DEATH NOTE",
+            "director": "Not Given",
+            "country": "Japan",
+            "date_added": "10/15/2016",
+            "release_year": 2006,
+            "rating": "TV-14",
+            "duration": "1 Season"
+          }
+        ]
+      },
+      {
+        "normalized_title": "esperando la carroza",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s304",
+            "type": "Movie",
+            "title": "Esperando la carroza",
+            "director": "Alejandro Doria",
+            "country": "Argentina",
+            "date_added": "8/5/2021",
+            "release_year": 1985,
+            "rating": "TV-MA",
+            "duration": "95 min"
+          },
+          {
+            "show_id": "s6706",
+            "type": "Movie",
+            "title": "Esperando La Carroza",
+            "director": "Alejandro Doria",
+            "country": "Argentina",
+            "date_added": "7/15/2018",
+            "release_year": 1985,
+            "rating": "NR",
+            "duration": "95 min"
+          }
+        ]
+      },
+      {
+        "normalized_title": "fullmetal alchemist",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s5034",
+            "type": "Movie",
+            "title": "FullMetal Alchemist",
+            "director": "Fumihiko Sori",
+            "country": "Japan",
+            "date_added": "2/19/2018",
+            "release_year": 2017,
+            "rating": "TV-PG",
+            "duration": "134 min"
+          },
+          {
+            "show_id": "s5096",
+            "type": "TV Show",
+            "title": "Fullmetal Alchemist",
+            "director": "Not Given",
+            "country": "Japan",
+            "date_added": "1/1/2018",
+            "release_year": 2003,
+            "rating": "TV-14",
+            "duration": "1 Season"
+          }
+        ]
+      },
+      {
+        "normalized_title": "love in a puff",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s160",
+            "type": "Movie",
+            "title": "Love in a Puff",
+            "director": "Pang Ho-cheung",
+            "country": "Hong Kong",
+            "date_added": "9/1/2021",
+            "release_year": 2010,
+            "rating": "TV-MA",
+            "duration": "103 min"
+          },
+          {
+            "show_id": "s7346",
+            "type": "Movie",
+            "title": "Love In A Puff",
+            "director": "Pang Ho-cheung",
+            "country": "Hong Kong",
+            "date_added": "8/1/2018",
+            "release_year": 2010,
+            "rating": "TV-MA",
+            "duration": "103 min"
+          }
+        ]
+      },
+      {
+        "normalized_title": "sin senos s\u00ed hay para\u00edso",
+        "count": 2,
+        "records": [
+          {
+            "show_id": "s1271",
+            "type": "TV Show",
+            "title": "Sin senos s\u00ed hay para\u00edso",
+            "director": "Not Given",
+            "country": "United States",
+            "date_added": "2/25/2021",
+            "release_year": 2018,
+            "rating": "TV-MA",
+            "duration": "3 Seasons"
+          },
+          {
+            "show_id": "s8023",
+            "type": "TV Show",
+            "title": "Sin Senos s\u00ed Hay Para\u00edso",
+            "director": "Not Given",
+            "country": "United States",
+            "date_added": "1/11/2019",
+            "release_year": 2018,
+            "rating": "TV-MA",
+            "duration": "3 Seasons"
+          }
+        ]
+      }
+    ]
+  },
+  "text_anomalies": {
+    "title": {
+      "leading_or_trailing_whitespace": 1,
+      "non_breaking_space_count": 5,
+      "embedded_newline_count": 1
+    }
+  },
+  "content_type_distribution": {
+    "Movie": 6126,
+    "TV Show": 2664
+  },
+  "rating_distribution": {
+    "TV-MA": 3205,
+    "TV-14": 2157,
+    "TV-PG": 861,
+    "R": 799,
+    "PG-13": 490,
+    "TV-Y7": 333,
+    "TV-Y": 306,
+    "PG": 287,
+    "TV-G": 220,
+    "NR": 79,
+    "G": 41,
+    "TV-Y7-FV": 6,
+    "NC-17": 3,
+    "UR": 3
+  },
+  "country_summary": {
+    "unique_countries": 86,
+    "comma_separated_multi_country_rows": 0,
+    "top_15": {
+      "United States": 3240,
+      "India": 1057,
+      "United Kingdom": 638,
+      "Pakistan": 421,
+      "Not Given": 287,
+      "Canada": 271,
+      "Japan": 259,
+      "South Korea": 214,
+      "France": 213,
+      "Spain": 182,
+      "Mexico": 138,
+      "Egypt": 123,
+      "Australia": 114,
+      "Turkey": 112,
+      "Nigeria": 105
+    },
+    "countries_ge_50": 25,
+    "countries_ge_20": 38,
+    "countries_ge_10": 44,
+    "countries_lt_10": 42,
+    "singleton_countries": 18
+  },
+  "genre_summary": {
+    "unique_listed_in_combinations": 513,
+    "unique_individual_genres": 42,
+    "genres_per_title": {
+      "1": 2012,
+      "2": 3052,
+      "3": 3726
+    },
+    "top_20_genres": {
+      "International Movies": 2752,
+      "Dramas": 2426,
+      "Comedies": 1674,
+      "International TV Shows": 1349,
+      "Documentaries": 869,
+      "Action & Adventure": 859,
+      "TV Dramas": 762,
+      "Independent Movies": 756,
+      "Children & Family Movies": 641,
+      "Romantic Movies": 616,
+      "Thrillers": 577,
+      "TV Comedies": 573,
+      "Crime TV Shows": 469,
+      "Kids' TV": 448,
+      "Docuseries": 394,
+      "Music & Musicals": 375,
+      "Romantic TV Shows": 370,
+      "Horror Movies": 357,
+      "Stand-Up Comedy": 343,
+      "Reality TV": 255
+    },
+    "all_genres": {
+      "International Movies": 2752,
+      "Dramas": 2426,
+      "Comedies": 1674,
+      "International TV Shows": 1349,
+      "Documentaries": 869,
+      "Action & Adventure": 859,
+      "TV Dramas": 762,
+      "Independent Movies": 756,
+      "Children & Family Movies": 641,
+      "Romantic Movies": 616,
+      "Thrillers": 577,
+      "TV Comedies": 573,
+      "Crime TV Shows": 469,
+      "Kids' TV": 448,
+      "Docuseries": 394,
+      "Music & Musicals": 375,
+      "Romantic TV Shows": 370,
+      "Horror Movies": 357,
+      "Stand-Up Comedy": 343,
+      "Reality TV": 255,
+      "British TV Shows": 252,
+      "Sci-Fi & Fantasy": 243,
+      "Sports Movies": 219,
+      "Anime Series": 174,
+      "Spanish-Language TV Shows": 173,
+      "TV Action & Adventure": 167,
+      "Korean TV Shows": 151,
+      "Classic Movies": 116,
+      "LGBTQ Movies": 102,
+      "TV Mysteries": 98,
+      "Science & Nature TV": 92,
+      "TV Sci-Fi & Fantasy": 83,
+      "TV Horror": 75,
+      "Anime Features": 71,
+      "Cult Movies": 71,
+      "Teen TV Shows": 69,
+      "Faith & Spirituality": 65,
+      "TV Thrillers": 57,
+      "Stand-Up Comedy & Talk Shows": 56,
+      "Movies": 53,
+      "Classic & Cult TV": 26,
+      "TV Shows": 16
+    }
+  },
+  "release_year_summary": {
+    "min": 1925,
+    "max": 2021,
+    "mean": 2014.18,
+    "std": 8.83,
+    "median": 2017,
+    "q25": 2013,
+    "q75": 2019,
+    "pre_1980_count": 122,
+    "2015_to_2021_count": 6207,
+    "2015_to_2021_pct": 70.61
+  },
+  "duration_summary": {
+    "movie_duration_min": {
+      "count": 6126,
+      "mean": 99.58,
+      "std": 28.28,
+      "min": 3,
+      "q25": 87,
+      "median": 98,
+      "q75": 114,
+      "max": 312
+    },
+    "tv_seasons": {
+      "count": 2664,
+      "mean": 1.75,
+      "std": 1.55,
+      "min": 1,
+      "q25": 1,
+      "median": 1,
+      "q75": 2,
+      "max": 17,
+      "one_season_pct": 67.23
+    }
+  },
+  "date_added_summary": {
+    "unparseable_count": 0,
+    "min_date": "2008-01-01",
+    "max_date": "2021-09-25",
+    "date_added_year_lt_release_year_count": 14
+  },
+  "generated_plots": [
+    "outputs/content_type_distribution.png",
+    "outputs/genre_distribution.png",
+    "outputs/rating_distribution.png",
+    "outputs/release_year_distribution.png",
+    "outputs/duration_distribution_by_type.png",
+    "outputs/missing_value_analysis.png"
+  ],
+  "dataset_sha256_after": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3",
+  "dataset_integrity_verified": true
+}

@@ -1,0 +1,226 @@
+{
+  "candidate_features_evaluated": [
+    "type",
+    "listed_in",
+    "country",
+    "rating",
+    "release_year",
+    "duration"
+  ],
+  "recommended_primary_features": [
+    "type",
+    "listed_in",
+    "rating",
+    "release_year",
+    "movie_duration_min",
+    "tv_seasons"
+  ],
+  "conditional_ablation_features": [
+    "country"
+  ],
+  "policy_validation": {
+    "valid": true,
+    "selected_features": [
+      "type",
+      "listed_in",
+      "rating",
+      "release_year",
+      "movie_duration_min",
+      "tv_seasons"
+    ],
+    "excluded_verified": [
+      "date_added",
+      "director",
+      "show_id",
+      "title"
+    ],
+    "overlap": []
+  },
+  "feature_evaluation_table": [
+    {
+      "feature": "type",
+      "raw_dtype": "str",
+      "cardinality": 2,
+      "missing_pct": 0.0,
+      "status": "INCLUDE (Core / Stratification Key)",
+      "encoding": "Binary indicator (Movie=1, TV Show=0)",
+      "risks_and_notes": "Clean binary split (69.7% Movie / 30.3% TV Show); test both unified and type-stratified clustering."
+    },
+    {
+      "feature": "listed_in",
+      "raw_dtype": "str",
+      "cardinality": 42,
+      "missing_pct": 0.0,
+      "status": "INCLUDE (Core)",
+      "encoding": "MultiLabelBinarizer (42 genres, 1-3 active per row)",
+      "risks_and_notes": "Primary thematic signal; some genres are type-exclusive (e.g. TV Dramas vs Dramas). Test genre-only vs full ablation."
+    },
+    {
+      "feature": "rating",
+      "raw_dtype": "str",
+      "cardinality": 14,
+      "missing_pct": 0.0,
+      "status": "INCLUDE (Core)",
+      "encoding": "OneHotEncoder (14 levels, or group rare <20 -> 11 levels)",
+      "risks_and_notes": "Captures audience maturity segmentation; rare categories (NC-17=3, UR=3, TV-Y7-FV=6) should be grouped or left unscaled."
+    },
+    {
+      "feature": "release_year",
+      "raw_dtype": "int64",
+      "cardinality": 74,
+      "missing_pct": 0.0,
+      "status": "INCLUDE (Core)",
+      "encoding": "Numeric (StandardScaler or RobustScaler)",
+      "risks_and_notes": "Left-skewed (1925-2021, median 2017); RobustScaler limits leverage of pre-1980 classics (z < -10 under StandardScaler)."
+    },
+    {
+      "feature": "duration",
+      "raw_dtype": "str",
+      "cardinality": 220,
+      "missing_pct": 0.0,
+      "status": "INCLUDE (Engineered Split)",
+      "encoding": "Split into movie_duration_min & tv_seasons (within-type z-score, 0 outside type)",
+      "risks_and_notes": "MUST NOT combine minutes and seasons into one numeric column; incompatible physical units."
+    },
+    {
+      "feature": "country",
+      "raw_dtype": "str",
+      "cardinality": 86,
+      "missing_pct": 3.27,
+      "status": "INCLUDE (Ablation / Rare-Grouped)",
+      "encoding": "OneHotEncoder with rare grouping (min_freq=20 -> 39 cols, or min_freq=50 -> 26 cols) + explicit 'Not Given'",
+      "risks_and_notes": "86 raw countries with 42 having <10 titles; ungrouped StandardScaler spikes singleton countries ~93.7x. Test +/- country in ablation."
+    },
+    {
+      "feature": "director",
+      "raw_dtype": "str",
+      "cardinality": 4528,
+      "missing_pct": 29.44,
+      "status": "EXCLUDE",
+      "encoding": "N/A (Investigated separately)",
+      "risks_and_notes": "4,528 unique values (80.8% singletons) & 90.65% Not Given for TV Shows vs 2.82% for Movies."
+    },
+    {
+      "feature": "date_added",
+      "raw_dtype": "str",
+      "cardinality": 1713,
+      "missing_pct": 0.0,
+      "status": "EXCLUDE (Post-hoc Profiling Only)",
+      "encoding": "N/A",
+      "risks_and_notes": "Reflects Netflix catalog licensing dates rather than intrinsic content traits; 14 rows have date_added < release_year."
+    },
+    {
+      "feature": "title",
+      "raw_dtype": "str",
+      "cardinality": 8787,
+      "missing_pct": 0.0,
+      "status": "EXCLUDE",
+      "encoding": "N/A",
+      "risks_and_notes": "Title memorization risk; 8,781 unique normalized strings across 8,790 rows."
+    },
+    {
+      "feature": "show_id",
+      "raw_dtype": "str",
+      "cardinality": 8790,
+      "missing_pct": 0.0,
+      "status": "EXCLUDE",
+      "encoding": "N/A",
+      "risks_and_notes": "Arbitrary catalog identifier; zero semantic clustering signal."
+    }
+  ],
+  "director_investigation": {
+    "total_rows": 8790,
+    "not_given_count": 2588,
+    "not_given_pct": 29.44,
+    "movie_not_given_pct": 2.82,
+    "tv_show_not_given_pct": 90.65,
+    "unique_total_values": 4528,
+    "unique_known_directors": 4527,
+    "singleton_directors": 3659,
+    "singleton_pct_of_known": 80.83,
+    "directors_ge_5_titles": 96,
+    "top_5_known_directors": {
+      "Rajiv Chilaka": 20,
+      "Ra\u00fal Campos, Jan Suter": 18,
+      "Alastair Fothergill": 18,
+      "Suhas Kadav": 16,
+      "Marcus Raboy": 16
+    },
+    "decision": "EXCLUDE",
+    "rationale": "Structural missingness (90.65% Not Given in TV Shows vs 2.82% in Movies) plus extreme cardinality (4,527 unique known directors, 80.83% singletons) would explode Euclidean space and act as a noisy proxy for content type."
+  },
+  "genre_type_coupling": {
+    "total_unique_genres": 42,
+    "movie_only_genres_count": 20,
+    "tv_only_genres_count": 22,
+    "shared_genres_count": 0,
+    "shared_genres": [],
+    "rare_genres_lt_50": {
+      "Classic & Cult TV": 26,
+      "TV Shows": 16
+    },
+    "avg_genres_per_title": 2.195
+  },
+  "clustering_preparation_metrics": {
+    "dimensionality": {
+      "core_baseline_dims": 58,
+      "core_plus_country_g50_dims": 84,
+      "core_plus_country_g20_dims": 97,
+      "core_plus_country_full_dims": 146,
+      "with_director_dims": 4674
+    },
+    "rarity_grouping": {
+      "rating_full_cols": 14,
+      "rating_grouped_ge20_cols": 12,
+      "country_full_cols": 86,
+      "country_grouped_ge20_cols": 39,
+      "country_grouped_ge50_cols": 26
+    },
+    "scaling_comparison": {
+      "release_year_standard_scaled_range": [
+        -10.11,
+        0.77
+      ],
+      "release_year_robust_scaled_range": [
+        -15.33,
+        0.67
+      ],
+      "singleton_dummy_standard_scaler_spike": 93.76
+    },
+    "block_variance_shares_pct": {
+      "core_unscaled_binaries": {
+        "continuous_year_dur (3d)": 40.98,
+        "type_binary (1d)": 4.33,
+        "genre_multihot (42d)": 38.69,
+        "rating_ohe (14d)": 16.01
+      },
+      "core_plus_country_full_unscaled_binaries": {
+        "continuous_year_dur (3d)": 34.99,
+        "type_binary (1d)": 3.69,
+        "genre_multihot (42d)": 33.03,
+        "rating_ohe (14d)": 13.67,
+        "country_ohe_full (86d)": 14.62
+      },
+      "all_columns_standard_scaled": {
+        "continuous_year_dur (3d)": 1.38,
+        "type_std (1d)": 0.69,
+        "genre_std (42d)": 28.97,
+        "rating_std (14d)": 9.66,
+        "country_std_full (86d)": 59.31
+      }
+    },
+    "memory_footprint_kb": {
+      "core_dense_float64_kb": 3982.97,
+      "core_sparse_csr_kb": 600.68,
+      "core_sparsity_pct": 90.52,
+      "core_plus_country_g20_dense_kb": 6661.17,
+      "core_plus_country_g20_sparse_kb": 703.69,
+      "core_plus_country_g20_sparsity_pct": 93.3,
+      "director_dense_only_mb_est": 303.66,
+      "director_sparse_kb": 137.35
+    }
+  },
+  "feature_selection_chart": "outputs/feature_selection_summary.png",
+  "dataset_sha256": "90b02beeb554921f81d3b9a774d0f7766f6a65240162565f6b4082165dc2a1d3",
+  "dataset_integrity_verified": true
+}
